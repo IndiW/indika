@@ -221,6 +221,11 @@ const PROJECTS: {
     desc: "Spin up color assignments for a photo hunt.",
     href: "/color-hunt-wheel",
   },
+  {
+    name: "Marvel Universe",
+    desc: "Endgame intro, holo trading cards, 3D Origins comic & Thanos snap.",
+    href: "/marvel",
+  },
 ];
 
 // Vertical rhythm, matching the gaps already established above (role text

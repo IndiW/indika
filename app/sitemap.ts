@@ -20,6 +20,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.5,
       changeFrequency: "weekly" as const,
     },
+    {
+      path: "/marvel",
+      priority: 0.8,
+      changeFrequency: "monthly" as const,
+    },
   ];
 
   return routes.map(({ path, priority, changeFrequency }) => ({
